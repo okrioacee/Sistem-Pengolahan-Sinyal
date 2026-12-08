@@ -1,0 +1,12 @@
+[package]
+name = "enose"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+calamine = "0.24"
+csv = "1"
+
+[profile.release]
+opt-level = 3
+strip = true
